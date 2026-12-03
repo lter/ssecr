@@ -49,9 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-c666e289de25ced937e671430b5d1c23.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-752709fbd7e2d82ed14b23dcfe38744d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-c666e289de25ced937e671430b5d1c23.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-20c05c2ba77b0cdcda6b34886d1d9876.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-29ace4f42d194b1b06bf099f593f78b0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-20c05c2ba77b0cdcda6b34886d1d9876.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/quarto-contrib/fontawesome6-0.1.0/all.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/fontawesome6-0.1.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -367,7 +367,8 @@ gtag('config', 'G-YGFW2JT4EY', { 'anonymize_ip': true});
 </div>
 </div>
 </div>
-<p>Depositing your assembled dataset in a public repository ensures that others can find it and (importantly) cite it effectively. Using a repository with high-quality, machine-readable metadata goes a long way toward ensuring that it is usable and appropriately credited. Unless there is a specific reason not to use the <a href="https://edirepository.org/">Environmental Data Initiative (EDI) repository</a>, it is what we recommend for LTER-related data because EDI serves some of the most “findable, accessible, interoperable, and reusable” (FAIR) environmental data available. Also, since EDI serves the vast majority of LTER data, co-locating your synthesis data makes it more available to users seeking similar types of data.</p>
+<p>Depositing your assembled dataset in a public repository ensures that others can find it and (importantly) cite it when they use it in their own research. Thinking back to Module 4, remember that <a href="../module-04.html#data-repositories:~:text=A word about metadata"><strong>metadata</strong> is the key</a> to finding and using published datasets. Using a repository that emphasizes high-quality, machine-readable metadata will help ensure that your data are discoverable, usable and appropriately credited.</p>
+<p>Unless there is a specific reason not to use the <a href="https://edirepository.org/">Environmental Data Initiative (EDI) repository</a>, it is what we recommend for LTER-related data because EDI serves some of the most “findable, accessible, interoperable, and reusable” (FAIR) environmental data available. Also, since EDI serves the vast majority of LTER data, co-locating your synthesis data makes them more available to users seeking similar types of data.</p>
 <p align="center">
 <img src="topics/images/figure_data-package.png" alt="a pipeline from data and metadata, through quality report and resource map to finished data package" width="100%">
 </p><figcaption>
@@ -379,11 +380,51 @@ Authors provide data and metadata to EDI through ezEML. EDI checks for metadata 
 <li><p><strong>General dataset descriptors</strong>: You’ll need a title, abstract, keywords and list of dataset creators (with associated <a href="https://orcid.org/">ORCIDs</a>). While it’s tempting to just use the abstract for your paper here, an abstract for a dataset does NOT focus on scientific findings. Instead, focus on the purpose of the data, how they were assembled and what decisions were made in the process. In writing your metadata, try to adopt the perspective of a data user and ensure that the information you provide answers questions they might have about data quality and fitness for use.</p></li>
 <li><p><strong>Data table descriptors</strong>: The most common submission formats in EDI are simple comma-separated value (CSV) tables. What tables does your synthesized dataset contain, and how do they relate to each other?</p></li>
 <li><p><strong>Column descriptors</strong>: List the column names, units, and descriptions for each column in each table.</p></li>
-<li><p><strong>Methods</strong>: Be ready to describe, in reproducible detail, the steps used to create the published dataset. For a synthesis project, your team probably spent considerable time finding, cleaning, harmonizing, and assembling the finished product into something that could be analyzed. What were these steps?</p></li>
+<li><p><strong>Methods</strong>: Be ready to describe, in reproducible detail, the steps used to create the published dataset. For a synthesis project, your team probably spent considerable time finding, cleaning, harmonizing, and assembling the finished product into something that could be analyzed. What were these steps? Again, don’t copy the methods section from your paper here and instead focus on the collection and preparation of the data.</p></li>
 <li><p><strong>Provenance</strong>: What original data sources did you draw on? You’ll want your dataset to link to the original data sources so that they, too, receive credit for their work. In ezEML, data provenance information is associated with the methods metadata, and links are displayed on all EDI dataset landing pages.</p></li>
 <li><p><strong>Reuse</strong>: ezEML will ask you to decide on a license for reuse of your synthesized data. EDI and LTER recommend using a <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC-0 public domain dedication</a> which allows reuse and adaptation without requiring a specific form of citation. Professional standards and EDI policy encourage citation, but preserving flexibility about the form of citation relieves downstream users from the obligation to cite data in ways that may not be workable for large syntheses. <a href="https://creativecommons.org/licenses/by/4.0/deed.en">CC-BY</a> is also an acceptable license. It allows downstream users to re-share and adapt the licensed work, but requires that users “give appropriate credit, provide a link to the license, and indicate if changes were made.”</p></li>
-<li><p><strong>Sharing code</strong>: Chances are, your code is already public on GitHub (and hopefully, well documented), but you’ll want to create a persistent reference to the version of the code that you used to conduct <em>this</em> analysis. One way to go is to package your code along with your data on EDI. That approach makes the code findable, because it is right there with the data, but the code remains static, and it can be difficult to represent the software package structure and release history. Many researchers now prefer to release their GitHub repository <a href="https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content">code on Zenodo</a> and reference the specific release with their dataset in EDI or another repository. This allows continued development of code in the repository, while linking together the dataset and the code for creating or analyzing it. This approach is great for synthesis groups that will continue adding new data, analyses, or publications in the future.</p></li>
+<li><p><strong>Sharing code</strong>: Chances are, your code is already public on GitHub (and hopefully, well documented), but you’ll want to create a persistent reference to the version of the code that you used to conduct <em>this</em> analysis. One way to go is to package your code along with your data on EDI. That approach makes the code findable, because it is right there with the data, but the code remains static, and it can be difficult to represent the software package structure and release history. Many researchers now prefer to release their GitHub repository <a href="https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content">code on Zenodo</a> and reference the specific release in the metadata of their EDI (or other repository) dataset, usually in the methods. This allows continued development of code in the repository, while linking together the dataset and code for creating or analyzing it. This approach is great for synthesis groups that will continue adding new data, analyses, or publications in the future.</p></li>
 </ul>
+<div class="callout callout-style-default callout-warning no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Warning</span><i class="fa-solid fa-rocket" aria-label="rocket"></i> Activity: Explore a synthesis dataset
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>In this activity we’ll break into 5 groups and have each group explore datasets published by synthesis groups. Dataset links for each group are provided in the panels below. Once in your breakout room, take five minutes to explore the dataset. Check the metadata and think about how the dataset would be useful to another researcher.</p>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href="">Group 1</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href="">Group 2</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-3" role="tab" aria-controls="tabset-1-3" aria-selected="false" href="">Group 3</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-4-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-4" role="tab" aria-controls="tabset-1-4" aria-selected="false" href="">Group 4</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-5-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-5" role="tab" aria-controls="tabset-1-5" aria-selected="false" href="">Group 5</a></li></ul>
+<div class="tab-content">
+<div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
+<p>Wieder, W.R., D. Pierson, S.R. Earl, K. Lajtha, S. Baer, F. Ballantyne, A.A. Berhe, S. Billings, L.M. Brigham, S.S. Chacon, J. Fraterrigo, S.D. Frey, K. Georgiou, M. de Graaff, A.S. Grandy, M.D.&nbsp;Hartman, S.E. Hobbie, C. Johnson, J. Kaye, E. Snowman, M.E. Litvak, M.C. Mack, A. Malhotra, J.A.M. Moore, K. Nadelhoffer, C. Rasmussen, W.L. Silver, B.N. Sulman, X. Walker, and S. Weintraub. 2020. SOils DAta Harmonization database (SoDaH): an open-source synthesis of soil data from research networks ver 1. Environmental Data Initiative. <a href="https://doi.org/10.6073/pasta/9733f6b6d2ffd12bf126dc36a763e0b4" class="uri">https://doi.org/10.6073/pasta/9733f6b6d2ffd12bf126dc36a763e0b4</a></p>
+</div>
+<div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
+<p>Jarzyna, M.A., K.E. Norman, J.M. LaMontagne, M.R. Helmus, D. Li, S.M. Parker, M. Perez Rocha, S. Record, E.R. Sokol, P. Zarnetske, and T.D. Surasinghe. 2021. temporalNEON: Repository containing raw and cleaned-up organismal data from the National Ecological Observatory Network (NEON) useful for evaluating the links between change in biodiversity and ecosystem stability ver 1. Environmental Data Initiative. <a href="https://doi.org/10.6073/pasta/7f0e0598132e3fea1bfd36a4257af643" class="uri">https://doi.org/10.6073/pasta/7f0e0598132e3fea1bfd36a4257af643</a></p>
+</div>
+<div id="tabset-1-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-3-tab">
+<p>Garner, L., Weinstein, B., Rickershauser, M., Baldino, M., Coates, H., Commins, M., Faber, T., Gula, J., Van Ert, S., Frederick, P., White, E., &amp; Ernest, S. K. M. (2025). EverWatch airborne bird imagery dataset for detection and species classification of Everglades wading birds (Version v1.0.0) [Dataset]. Zenodo. <a href="https://doi.org/10.5281/zenodo.17317117" class="uri">https://doi.org/10.5281/zenodo.17317117</a></p>
+</div>
+<div id="tabset-1-4" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-4-tab">
+<p>Nelson, J. A., Walther, S., Gans, F., Kraft, B., Weber, U., Novick, K., … &amp; Jung, M. (2024). X-BASE: the first terrestrial carbon and water flux products from an extended data-driven scaling framework, FLUXCOM-X. Biogeosciences, 21(22), 5079-5115. <a href="https://doi.org/10.5194/bg-21-5079-2024" class="uri">https://doi.org/10.5194/bg-21-5079-2024</a></p>
+</div>
+<div id="tabset-1-5" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-5-tab">
+<p>Smith, Melinda; Wilkins, Kate; Ohlert, Timothy (2025). Data for: Extreme drought impacts have been underestimated in grasslands and shrublands globally [Dataset]. Dryad. <a href="https://doi.org/10.5061/dryad.3j9kd51rb" class="uri">https://doi.org/10.5061/dryad.3j9kd51rb</a></p>
+</div>
+</div>
+</div>
+<p><strong>Report-outs and discussion (~10 min)</strong></p>
+<p>Now we’ll go around the room to each group for a quick report and discussion.</p>
+<ol type="1">
+<li>Briefly describe the dataset you explored.</li>
+<li>Was there any metadata you found especially useful or unclear?</li>
+<li>Who do you think might use this dataset, and how?</li>
+</ol>
+</div>
+</div>
 
 
 </section>
