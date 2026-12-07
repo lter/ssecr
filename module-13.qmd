@@ -2,6 +2,7 @@
 title: "Mapping the Way Ahead"
 ---
 
+```{=html}
 <!---
 !!! NOTE TO SSECR DESIGN TEAM !!!
 
@@ -9,12 +10,12 @@ This module uses raster and vector data that *are not widely available*.
 You _must_ run run the 'prep-data_spatial.R' script in the "scripts/" directory before you will be able to render this module.
 Reach out to Nick Lyon if questions exist.
 --->
+```
 
-:::{.callout-note icon="false" collapse="false"}
+::: {.callout-note icon="false" collapse="false"}
 ### {{< fa file-pen >}} Pre-Class Preparation
 
 There is no specific pre-class preparation for this module!
-
 :::
 
 {{< include topics/spatial-data-types.qmd >}}
@@ -29,11 +30,9 @@ There is no specific pre-class preparation for this module!
 
 {{< include topics/persuasive-proposal.qmd >}}
 
-
-
 # Prep Work for Next Module
 
-:::{.callout-note icon="false" collapse="false"}
+::: {.callout-note icon="false" collapse="false"}
 ### {{< fa file-pen >}} Pre-Class Preparation
 
 #### **Before we meet to cover the next module**, do all of the work in the callout like this one at the top of that module's page!
