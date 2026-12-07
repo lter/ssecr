@@ -17,10 +17,6 @@ There is no specific pre-class preparation for this module!
 
 :::
 
-{{< include topics/park-downhill.qmd >}}
-
-{{< include topics/persuasive-proposal.qmd >}}
-
 {{< include topics/spatial-data-types.qmd >}}
 
 {{< include topics/spatial-crs.qmd >}}
@@ -28,6 +24,12 @@ There is no specific pre-class preparation for this module!
 {{< include topics/spatial-map-making.qmd >}}
 
 {{< include topics/spatial-extract-data.qmd >}}
+
+{{< include topics/park-downhill.qmd >}}
+
+{{< include topics/persuasive-proposal.qmd >}}
+
+
 
 # Prep Work for Next Module
 
