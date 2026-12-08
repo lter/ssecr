@@ -1,0 +1,17 @@
+::::{.callout-warning icon="false"}
+### {{<fa rocket >}} Activity: Discuss Revisit Group Authorship Agreement
+
+With a partner/group discuss (some of) the following questions:
+
+Anytime a project undergoes a major transition, it's a good idea to revisit the approach to authorship. An agreement that worked well for an organized project with fixed membership may not be as appropriate for spin-off projects, spearheaded by individual team members and involving rotating groups of collaborators. 
+
+Break out into project groups and discuss the following questions as they might apply to emerging projects:
+
+-  Do we know of any emerging projects?
+-  Who wants to stay involved? In what ways?
+-  When related research opportunities arise, is there a responsibility to notify the group? To invite participation?
+-  Whether a team member wants to stay involved or not, what are the expectations for how members of this group are credited on future related projects?
+
+Record the decisions and preserve for further discussion as projects evolve.
+
+::::
