@@ -36,7 +36,7 @@ Even for an individual donor, you'll want to have a list of talking points that 
 
 One very useful approach for ensuring that your research plan makes sense and can be absorbed by a reviewer who is 1) often unfamiliar with your sub-field and 2) reading a lot of proposals in a hurry, is to develop and include some version of a logic model. As you might expect, a logic model lays out the elements of your research plan in a logical sequence moving from necessary inputs, through activities, to concrete outputs and expected outcomes. It's accompanied by a brief statement of goals and assumptions. By assembling this information concisely, in one place, it gives reveiewers a roadmap for reading your proposal and allows them (and you) to assess whether the inputs and activities are, in fact, likely to lead to the proposed outcomes.  
 
-![](topics/images/logic-model-example.png){fig-alt="image of a logic model format, including inputs, activites, outputs and outcomes (long and short-term)"}
+![](topics/images/logic-model-example.png){fig-alt="image of a logic model format, including inputs, activites, outputs and outcomes (long and short-term)" .lightbox}
 
 There are MANY different formats for logic models (known in some fields as a "theory of change" or conceptual model). Copy and re-use a [**template for the version**](https://docs.google.com/presentation/d/1JR-GTNtTcAs-A3qF-oLWq9C2fiY6CvsLt7PKcvXOIRc/copy) illustrated above -- or get fancy and develop your own graphical version, but be sure that the key elements are included and that the logical flow is apparent. 
 
