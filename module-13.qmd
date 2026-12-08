@@ -30,6 +30,8 @@ There is no specific pre-class preparation for this module!
 
 {{< include topics/persuasive-proposal.qmd >}}
 
+{{< include topics/persuasive-proposal.qmd >}}
+
 # Prep Work for Next Module
 
 ::: {.callout-note icon="false" collapse="false"}
