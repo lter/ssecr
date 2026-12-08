@@ -69,14 +69,14 @@ If a particular dataset is not useful, jot down a few notes on, **_why_ is it no
 
 ### Team Delegation
 
-If you start relying on a data inventory, **it can become a valuable place to assign or delegate tasks within your group.** This can also be helpful at the end of the project when you're trying to remember who deserves credit for finding data/metadata. It can also be a helpful way to track **progress and status** of shared work. We will discuss more sophisticated methods for [project management](module-06.qmd#beginning-to-manage-the-project) later, but to start with, consider adding columns to your data inventory to track:
+If you start relying on a data inventory, **it can become a valuable place to assign or delegate tasks within your group.** This can also be helpful at the end of the project when you're trying to remember who deserves credit for finding data/metadata. It can also be a helpful way to track **progress and status** of shared work. We will discuss more sophisticated methods for [project management](https://lter.github.io/ssecr/module-06.html#beginning-to-manage-the-project) later, but to start with, consider adding columns to your data inventory to track:
 
 - Who--in your group--is responsible for filling out the other columns for the dataset?
     - I.e., whose 'homework' is it to flesh out this row of the data inventory?
 - Who is responsible for double-checking the metadata entered by the first team member?
 - Who is the primary point of contact with the original data owner/maintainer?
 - What is the current status of the dataset?
-    - Consider adding categories that reflect your workflow at this time, e.g., "data found", "metadata complete", "not applicable". You may add to this list as you outline and refine dataset-specific tasks in your [workflow plan](module-07.qmd#making-a-workflow-plan)
+    - Consider adding categories that reflect your workflow at this time, e.g., "data found", "metadata complete", "not applicable". You may add to this list as you outline and refine dataset-specific tasks in your [workflow plan](https://lter.github.io/ssecr/module-07.html#making-a-workflow-plan)
 
 
 :::
