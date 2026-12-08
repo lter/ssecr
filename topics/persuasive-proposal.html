@@ -54,6 +54,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/bootstrap/bootstrap-c666e289de25ced937e671430b5d1c23.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/quarto-contrib/fontawesome6-0.1.0/all.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/fontawesome6-0.1.0/latex-fontsize.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -399,7 +402,7 @@ gtag('config', 'G-YGFW2JT4EY', { 'anonymize_ip': true});
 <section id="tying-at-all-together" class="level3">
 <h3 class="anchored" data-anchor-id="tying-at-all-together">Tying at All Together</h3>
 <p>One very useful approach for ensuring that your research plan makes sense and can be absorbed by a reviewer who is 1) often unfamiliar with your sub-field and 2) reading a lot of proposals in a hurry, is to develop and include some version of a logic model. As you might expect, a logic model lays out the elements of your research plan in a logical sequence moving from necessary inputs, through activities, to concrete outputs and expected outcomes. It’s accompanied by a brief statement of goals and assumptions. By assembling this information concisely, in one place, it gives reveiewers a roadmap for reading your proposal and allows them (and you) to assess whether the inputs and activities are, in fact, likely to lead to the proposed outcomes.</p>
-<p><img src="topics/images/logic-model-example.png" class="img-fluid" alt="image of a logic model format, including inputs, activites, outputs and outcomes (long and short-term)"></p>
+<p><a href="topics/images/logic-model-example.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="topics/images/logic-model-example.png" class="img-fluid" alt="image of a logic model format, including inputs, activites, outputs and outcomes (long and short-term)"></a></p>
 <p>There are MANY different formats for logic models (known in some fields as a “theory of change” or conceptual model). Copy and re-use a <a href="https://docs.google.com/presentation/d/1JR-GTNtTcAs-A3qF-oLWq9C2fiY6CvsLt7PKcvXOIRc/copy"><strong>template for the version</strong></a> illustrated above – or get fancy and develop your own graphical version, but be sure that the key elements are included and that the logical flow is apparent.</p>
 </section>
 <section id="feedback-is-your-friend" class="level3">
@@ -1019,6 +1022,38 @@ gtag('config', 'G-YGFW2JT4EY', { 'anonymize_ip': true});
     </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 
