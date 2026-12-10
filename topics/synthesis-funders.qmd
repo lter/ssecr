@@ -8,7 +8,6 @@ After completing this topic you will be able to:
 - <u>Identify</u> sources of synthesis funding
 :::
 
-
 ::: {.panel-tabset}
 ### Synthesis Centers
 
