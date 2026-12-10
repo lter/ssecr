@@ -28,6 +28,8 @@ There is no specific pre-class preparation for this module!
 
 {{< include topics/park-downhill.qmd >}}
 
+{{< include topics/synthesis-funders.qmd >}}
+
 {{< include topics/persuasive-proposal.qmd >}}
 
 # Prep Work for Next Module

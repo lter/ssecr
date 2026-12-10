@@ -1,0 +1,52 @@
+## Funders of Synthesis
+
+::: {.callout-tip icon="false" collapse="false"}
+### {{< fa brain >}} Learning Objectives
+
+After completing this topic you will be able to:
+
+- <u>Identify</u> sources of synthesis funding
+:::
+
+
+::: {.panel-tabset}
+### Synthesis Centers
+
+- National Center for Ecological Analysis and Synthesis (NCEAS) | [nceas.ucsb.edu](https://www.nceas.ucsb.edu/calls-for-proposals)
+  - NCEAS Morpho Program | [nceas.ucsb.edu/morpho](https://www.nceas.ucsb.edu/morpho)
+  - NCEAS Luna Program | [nceas.ucsb.edu/luna](https://www.nceas.ucsb.edu/luna)
+- Environmental Data Science Innovation & Impact Lab (ESIIL) | [esiil.org](https://esiil.org/)
+- Long Term Ecological Research Network (LTER) | [lternet.edu](https://lternet.edu/synthesis/)
+- USGS Powell Center | [usgs.gov](https://www.usgs.gov/centers/john-wesley-powell-center-for-analysis-and-synthesis/proposal-process)
+- German Center for Integrative Biodiversity Research (S-div) | [idiv.de](https://www.idiv.de/en/sdiv.html)
+- Canadian Institute of Ecology and Evolution (CIEE) | [ciee-icee.ca](https://www.ciee-icee.ca/)
+
+### Societies
+
+- New Phytologist Workshops | [newphytologist.org/workshops](https://www.newphytologist.org/workshops)
+- Gordon Research Conferences | [grc.org](https://www.grc.org/about/proposing-a-new-gordon-conference/)
+- Chapman Conferences | [agu.org](https://www.agu.org/meetings/chapmans)
+- British Ecological Society (BES) | [britishecologicalsociety.org](https://www.britishecologicalsociety.org/funding/synthesis-grants/)
+
+### National Science Foundation
+
+NSF has a number of synthesis-focused programs
+
+- Using Long-Term Research Associated Data (ULTRA) | [2024 Dear Colleagues Letter](https://www.nsf.gov/pubs/2024/nsf24081/nsf24081.jsp)
+- Core programs, e.g., [DEB](https://new.nsf.gov/funding/opportunities/division-environmental-biology-deb), IOS, MCB, Emerging Frontiers, OCE, OPP, RISE
+- Search solicitations for "synthesis activities," "synthesis projects"
+- Workshops
+
+### Resources by Funder
+
+| Funder | Travel | PI salary & direct project support | Direct analytical support | Postdoc funding | Facilitation & communication support |
+|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|
+| NSF | ✓ | ✓ |  | ✓ |  |
+| ESIIL | ✓ |  | ✓ | ✓ |  |
+| LTER | ✓ |  | ✓ |  |  |
+| NCEAS/Morpho/Luna | ✓ |  |  |  | ✓ |
+| Powell Center | ✓ |  |  | ✓ |  |
+
+Everyone offers travel support, but _different programs offer different kinds of additional support!_ Remember to budget for the kinds of support that are allowed.
+
+:::
