@@ -64,6 +64,8 @@ website:
         menu:
             - text: "2024 (v1.0)"
               href: https://lter.github.io/ssecr-2024/
+            - text: "2026 (v2.0)"
+              href: https://lter.github.io/ssecr-2026/
       - text: "Projects"
         href: projects.qmd 
       - text: "People"
