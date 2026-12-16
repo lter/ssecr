@@ -19,4 +19,8 @@ There is no specific pre-class preparation for this module!
 
 {{< include topics/communicate-jargon.qmd >}}
 
+{{< include topics/communicate-oral.qmd >}}
+
+{{< include topics/communicate-visual.qmd >}}
+
 {{< include topics/communicate-audiences.qmd >}}

@@ -1,0 +1,62 @@
+## Visual communication
+
+::: {.callout-tip icon="false" collapse="false"}
+### {{< fa brain >}} Learning Objectives
+
+After completing this topic you will be able to:
+
+-   <u>Explain</u> why visual design is a powerful tool for capturing and guiding attention
+:::
+
+Another major scientific skill is presenting your work visually, often in the form of a talk. When making a presentation, you can use basic design principles to emphasize your story and to maximize efficiency.
+
+### Visual hierarchy
+
+Visual hierarchy is a design principle that helps you make sure that you are communicating the important information in a way that is intuitive and eye-catching. According to the principles of visual hierarchy, important information should have:
+
+-   **Bolder** font weight
+-   **Larger** font size
+-   **Contrasting** color
+
+![An example of visual hierarchy, adapted from https://knowlegible.design/visual-hierarchy/](/topics/images/visual-hierarchy.png){fig-alt="A classic graphic design example of visual hierarchy, where words in the center are large, bold, and colorful and are read first, while smaller, lighter text is read later."}
+
+### Building figures
+
+We can't always simplify our science so that it's immediately digestible. If someone is reading your paper, then they have time to look at a figure, read the caption, and work out how everything fits together. If you use that same figure in a talk, you risk confusing and losing your audience. Luckily, when we're presenting we have the opportunity to bring the audience along for our thought process and slowly build up to complex figures.
+
+Let's look at an example, based on a figure from [Payne et al., 2024](https://doi.org/10.1111/1365-2656.14226).
+
+::: panel-tabset
+#### Published figure
+
+Here's a single-panel figure from the paper. 7 different pieces of information are labelled to show just how much the audience needs to take in at once. The figure caption adds much-needed context for the reader.
+
+![Breeding probability for adult female elephant seals increased up to age 11, and decreased after age 11, with the latter providing evidence for fertility senescence. Black points and error bars show the mean and 95% CI of breeding rates. Sample sizes for each age class are included above the points. Thin grey lines show the mean response for each year of the study (i.e. including the random effect of year). The thick solid lines and shaded areas show the mean response and 95% confidence interval of the fitted model, weighted by the number of seals observed in each year. The unweighted fitted model is shown by the dotted grey line. We show the weighted model because of the large impact of the random effect of year and different number of seals among years. Illustrations by Alex Boersma.](/topics/images/visual-comm-paper-fig.png){fig-alt="Figure showing breeding probability increases, then declines for elephant seals after a senescenct threshold."}
+
+**How do we make this more digestible for a live audience?**
+
+#### The axes
+
+Start with a blank plot and focus on explaining the x and y axes.
+
+![Blank plot with breeding probability on the y axis and age in years on the x axis.](/topics/images/visual-comm-axes.png){fig-alt="Blank plot with breeding probability on the y axis and age on the x axis."}
+
+#### The hypothesis
+
+Animate in a simple version of your hypothesis and say something like, "If our hypothesis is supported, we should see something like this."
+
+![Two lines have been added to the blank plot to reflect our hypothesis that breeding probability will increase while seals gain experience (green line with positive slope), then decrease as they become old and experience senescence (pink line with negative slope).](/topics/images/visual-comm-hypothesis.png){fig-alt="Two lines have been added to the blank plot to reflect our hypothesis that breeding probability will increase while seals gain experience (green line with positive slope), then decrease as they become old and experience senescence (pink line with negative slope)."}
+
+#### The data
+
+Add in the essential data. This is typically not everything you would show in the paper - in this example, the weighted model and the sample size have been removed to keep attention on the most important results. 
+
+![The real plot, simplified from the paper.](/topics/images/visual-comm-data.png){fig-alt="A simpler version of the original figure from the paper."}
+
+#### The context
+
+Finally, add in simple images (photos, illustrations, or icons) to help people interpret the results. 
+
+![The final plot presented in the talk.](/topics/images/visual-comm-final.png){fig-alt="The simplified plot alongside elephant seal illustrations, communicating the biological context."}
+
+:::

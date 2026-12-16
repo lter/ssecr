@@ -1,0 +1,26 @@
+## Oral communication
+
+:::{.callout-tip icon="false" collapse="false"}
+### {{< fa brain >}} Learning Objectives
+
+After completing this topic you will be able to: 
+
+- <u>Define</u> the Message Box and apply it to your work
+
+:::
+
+As scientists, we are mostly trained in written communication. We share our work with other scientists mostly through written articles in peer-reviewed journals. But there are other major parts of our job - presenting talks, making posters, and giving interviews - that require a different set of communication skills. 
+
+When you're standing at your poster at a conference or being asked to comment on your science on live TV, oral communication skills come in handy. The Message Box is a useful tool to help you take all the information you hold in your head and communicate it in a way that resonates with your chosen audience. It helps you turn your complex work into succinct, specific, digestible points. 
+
+![The Message Box, originally developed by COMPASS Science Communication.](/topics/images/message-box.png){fig-alt="The Message Box, with 5 areas within the box (Issue, Problems, So what, Solutions, Benefits) and one overarching area (Audience)."}
+
+:::: {.callout-warning icon="false"}
+### {{<fa rocket >}} Activity: Fill out the Message Box with your project team.
+
+Work with your project team to draft a first pass at your Message Box. Try to make your points as succinct and specific as possible.
+
+![Blank Message Box.](/topics/images/message-box-blank.png){fig-alt="The blank Message Box, with 5 areas within the box (Issue, Problems, So what, Solutions, Benefits) and one overarching area (Audience)."}
+
+
+::::
