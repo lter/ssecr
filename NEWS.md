@@ -7,7 +7,7 @@ This is the development version of the course. Changes from the preceding versio
 - Updates course policy on generative AI and adds discussion questions about genAI where appropriate
 - Adds synthesis fellow & project information for 2026 cohort
 - Adds "Funders of Synthesis" topic (to module 13)
-- Updates Science Communication model to include tips for oral and visual communication
+- Updates Science Communication module (module 14) to include tips for oral and visual communication
 
 ## Version 1.0
 
