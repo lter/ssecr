@@ -4,7 +4,7 @@ This is the development version of the course. Changes from the preceding versio
 
 - Separates original, single-focus modules into sub-components (called "topics") and re-organizes topics into modules that each contain a mix of interpersonal and technical skills needed for synthesis
 - Adds Zenodo DOI and citation information for materials
-- Updates course policy on generative AI and adds discussion questions about genAI where appropriate
+- Adds topic (to module 2) on responsible use of generative AI; updates course policy on genAI use; integrates material on leveraging genAI tools to select topics
 - Adds synthesis fellow & project information for 2026 cohort
 - Adds "Funders of Synthesis" topic (to module 13)
 - Updates Science Communication module (module 14) to include tips for oral and visual communication
@@ -20,7 +20,7 @@ This is the development version of the course. Changes from the preceding versio
     - Inclusive Facilitation
     - Data Visualization
     - Project Management
-    - Supporting Divergent, Emergenct, and Convergent Thinking
+    - Supporting Divergent, Emergent, and Convergent Thinking
     - Data Wrangling
     - Intellectual Credit
     - Analysis & Modeling
